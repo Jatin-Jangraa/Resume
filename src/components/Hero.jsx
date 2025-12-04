@@ -1,5 +1,4 @@
 import React from 'react'
-import Jatin from '../assets/Jatin.jpg'
 import Image from '../assets/Image.jpg'
 import {motion} from 'framer-motion'
 const Hero = () => {
@@ -31,7 +30,8 @@ const Hero = () => {
                    animate={{x:0 , opacity:1}}
                    transition={{duration:0.5 ,delay:.9}} 
                     className='my-2  max-w-xl py-6 font-light tracking-tight '>
-                      I ama passionate full stack developer with a knack for craftiing robust and scalable web application and Android Apps . With 1.4 years hands-on experience , I have honed my skills in front-end technologies like React . as well as backend technogies like Node.js , Express and MongoDB . My goal is to leverage my expertise to create innovative solutions that drive business growth and deliver exceptional user experience .  
+                      I am a dedicated Full Stack Developer with a strong passion for building robust, scalable, and user-friendly web and mobile applications. With 1.4 years of hands-on experience, I have developed strong expertise in front-end technologies like React and React Native, along with backend technologies such as Node.js, Express, and MongoDB.
+                      I focus on delivering clean, efficient, and optimized solutions that enhance business performance and offer seamless user experiences. My goal is to continuously grow as a developer while contributing to innovative projects that create real impact.
                     </motion.p>
                 </div>
             </div>
